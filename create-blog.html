@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Blog</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+
+        <div class="logo">My Blog</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="login.html">Logout</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- Create Blog Form -->
+
+    <section class="create-blog">
+
+        <div class="create-box">
+
+            <h2 id="formTitle">Create New Blog</h2>
+            <form id="blogForm">
+
+                <label>Blog Title</label>
+
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="Enter Blog Title"
+                    required
+                >
+
+                <label>Category</label>
+
+                <select id="category" required>
+
+                    <option value="">Select Category</option>
+                    <option>Technology</option>
+                    <option>Education</option>
+                    <option>Travel</option>
+                    <option>Food</option>
+
+                </select>
+
+                <label>Blog Content</label>
+
+                <textarea
+                    id="content"
+                    rows="8"
+                    placeholder="Write your blog..."
+                    required
+                ></textarea>
+
+                <label>Upload Image</label>
+
+                <input
+                    type="file"
+                    id="image"
+                >
+
+                <button type="submit">
+                    Publish Blog
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
