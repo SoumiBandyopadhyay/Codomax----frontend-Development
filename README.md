@@ -60,7 +60,7 @@ blog-app/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/blog-app.git
+https://github.com/SoumiBandyopadhyay/Codomax----frontend-Development/tree/main
 ```
 
 2. Open the project folder.
@@ -118,7 +118,7 @@ The application is responsive and works on:
 
 **Soumi bandyopadhyay**
 
-GitHub: https://github.com/SoumiBandyopadhyay/Codomax----frontend-Development/tree/main
+GitHub: https://github.com/SoumiBandyopadhyay
 
 ---
 
